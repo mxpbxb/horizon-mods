@@ -5,7 +5,7 @@ summary = "Old structure mods in one: Underground Biomes stone strata, Recurrent
 description = """
 A data-only mod that brings several old world-generation mods to Horizon:
 
-- **Underground Biomes Constructs:** 56 stones as big strata. Most of the world stays plain stone, with rare strata below y 50 in stone and deepslate, but stone biomes (the peaks, windswept hills, stony shores, dripstone caves, and Biomes O' Plenty's crags, volcanoes and highlands) are full of them. In about a quarter of the world a stone biome is all one stone instead.
+- **Underground Biomes Constructs:** rare underground strata in stone and deepslate, with additional irregular clusters near the surface in stone biomes such as peaks, windswept hills, stony shores and Biomes O' Plenty crags.
 - **Recurrent Complex:** surface buildings (towers, pyramids, forts, huts) and underground crypts.
 - **Ancient Structures:** German, Japanese and Mayan buildings, villages and temples.
 - **Generatormods:** building templates, Great Walls, walled cities with streets and cellular-automaton ruins, plus underground cities and dungeons.
@@ -22,6 +22,14 @@ source = "https://github.com/mxpbxb/structure-addon"
 icon = "icons/structure_addon.png"
 categories = ["worldgen", "adventure"]
 tags = ["structures", "dungeons", "caves", "stone"]
+
+[[versions]]
+version = "0.4.3"
+published = "2026-12-03"
+game = "26.3"
+file = "structure_addon-0.4.3.hmod"
+sha256 = "f35bbf06c668d98bd130672cf87ea92f9a92a19010cc494cc73941ce8745bf59"
+changelog = "Restores irregular stone clusters that span chunk boundaries. Stone-biome cluster attempts run at one quarter of their original rate. Removes the chunk-aligned solid stone pass. Only newly generated chunks change."
 
 [[versions]]
 version = "0.4.1"
